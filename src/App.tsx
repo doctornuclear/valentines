@@ -730,10 +730,10 @@ function PauseSlide({ onNext, sfx }: { onNext: () => void; sfx: Sfx }) {
 }
 
 function QuestionSlide({ onYes, sfx }: { onYes: () => void; sfx: Sfx }) {
-  const FIGHT_TRIGGER_CHASE = 24;
-  const LIGHTNING_TRIGGER_CHASE = 60;
+  const FIGHT_TRIGGER_CHASE = 12;
+  const LIGHTNING_TRIGGER_CHASE = 30;
   const POINTER_ATTACK_BOOST = 4;
-  const LIGHTNING_TRIGGER_POINTER = 56;
+  const LIGHTNING_TRIGGER_POINTER = 28;
   const CHASE_TICK_MS = 110;
   const arenaRef = useRef<HTMLDivElement | null>(null);
   const noRef = useRef<HTMLButtonElement | null>(null);
